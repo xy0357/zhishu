@@ -14,3 +14,6 @@ CHANGELOG.md
 DATA_MAP.md
 PAGE_MAP.md
 PROJECT_BRIEF.md
+__pycache__/
+*.py[cod]
+*.log
